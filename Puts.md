@@ -1,0 +1,1 @@
+When performing put operations lkvt creates the key and value. Then sends both the key and value to the respective client for your database. The time for each operation to be completed is recorded and stored to be displayed later. Operations can be done concurrently to any level you desire or by just one function.
